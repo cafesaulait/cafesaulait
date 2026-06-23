@@ -14,7 +14,7 @@
 <h2 align="center">Mes réseaux</h2>
 <p align="center">
 <a href="https://linkedin.com/in/angelina-chades" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="angelina-chades" height="30" width="40" /></a>
-<a href="https://www.behance.net/angelinachades2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="angelinachades2" height="30" width="40" /></a>
+<a href="https://www.behance.net/angelinachades" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/behance.svg" alt="angelinachades" height="30" width="40" /></a>
 </p>
 
 <h2 align="center">Langages et outils</h2>
